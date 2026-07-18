@@ -1,0 +1,822 @@
+{
+  "owner": {
+    "name": "المالك",
+    "phone": "0500000000",
+    "passwordHash": "$2y$10$AjeNDIEUPNTQ4jEUVSjwzeJFX89mtLe9axrOQhxh56Q1zuFrfVS5i"
+  },
+  "admins": [
+    {
+      "id": "240",
+      "name": "متعب العصيمي",
+      "phone": "0590899569",
+      "passwordHash": "$2y$10$eBDSr.EPkhBLrutJm6guTedp54HjGjGPj7DMWIJkXTDRimhpcouSq",
+      "deviceId": null,
+      "active": true
+    },
+    {
+      "id": "241",
+      "name": "وليد الشمري",
+      "phone": "0503515944",
+      "passwordHash": "$2y$10$r1qQ6396JSHA6nCgz2d5yOj13nsEMiC6CazLSkgU7DLRuZKjDOe1W",
+      "deviceId": null,
+      "active": true
+    },
+    {
+      "id": "242",
+      "name": "عيسى الرشيدي",
+      "phone": "0561311306",
+      "passwordHash": "$2y$10$.PDTtT748h2XHNxWmOJTxuL9OueCuqg53i9qbFYPq22bOfAR5yoTq",
+      "deviceId": null,
+      "active": true
+    },
+    {
+      "id": "243",
+      "name": "ثامر العنزي",
+      "phone": "0558363164",
+      "passwordHash": "$2y$10$6v3kfyw8Du2RE4e1m8BjYe7KlsskkGsohkTrjmg7hyObt1X6qBh5q",
+      "deviceId": null,
+      "active": true
+    },
+    {
+      "id": "244",
+      "name": "احمد حريصي",
+      "phone": "0545515212",
+      "passwordHash": "$2y$10$OjBZ2ecegLIJiHUaYQSq9OVuKQhV7wGO5KIyAEoeb8Q3Bt.iDvuMm",
+      "deviceId": null,
+      "active": true
+    },
+    {
+      "id": "245",
+      "name": "محمد المزيني",
+      "phone": "0569677717",
+      "passwordHash": "$2y$10$w1js82MQpSXZcYgRCMuWl.yD4/uVkmYcn5NSCE6FfD1edUMTZV3Wa",
+      "deviceId": null,
+      "active": true
+    },
+    {
+      "id": "284",
+      "name": "Test",
+      "phone": "0471423659",
+      "passwordHash": "c1f330d0aff31c1c87403f1e4347bcc21aff7c179908723535f2b31723702525",
+      "deviceId": null,
+      "active": true
+    },
+    {
+      "id": "285",
+      "name": "أحمد المشرف",
+      "phone": "0501111111",
+      "passwordHash": "$2y$10$UgUutLwPWjLszInAZVL7mepLy4ur1ddH7uYpQv0Rdip8.88SnpPd.",
+      "deviceId": null,
+      "active": true
+    }
+  ],
+  "employees": [
+    {
+      "id": "246",
+      "name": "هاني العامري",
+      "empNo": "3638",
+      "passwordHash": "$2y$10$CtMBAFCcmGV8K4zQdhoFo.5st7vUeIwvQVIrHVQVp.tiV5QSUYnOG",
+      "pinHash": "$2y$10$AdrSLGOb9nC81eYIwdpBFOSEXosHrRCcaEMr4BLaPMVsk/S747BfW",
+      "phone": "0507716702",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "247",
+      "name": "سليمان السهلي",
+      "empNo": "3506",
+      "passwordHash": "$2y$10$C2kg3pDWHxuDKeDF0k6A/OU0zWooP4uCZqxO5tPH3e20j/aKdQE3G",
+      "pinHash": "$2y$10$b2bPHnX1Tmi7YE6AUKW2..AKfUFnkSDH7A8mWmsZABaDiZ18e7kKm",
+      "phone": "0508910525",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "248",
+      "name": "متعب العاصمي",
+      "empNo": "3996",
+      "passwordHash": "$2y$10$X8TbkP6VBfxZgg2NUpkvHOl1n0NOvSfrrKoZwc5fworLY9q4lP76u",
+      "pinHash": "$2y$10$Cpst1.6AnmG/X9.aJJHTaOIYBKzkPSysDKko3geWxBox9Im5t7pAW",
+      "phone": "0594942424",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "249",
+      "name": "سعد السحيمي",
+      "empNo": "3577",
+      "passwordHash": "$2y$10$qcKim99Kr5xv82Yc9F04v.mUi1OkM1Gs0yn.35BTXgIoVaQe1GyUW",
+      "pinHash": "$2y$10$T3VC98V3RpEdNyYSZAR6ZuqbYH3snCIa.rNlrG8hoTwz8kkkNRPES",
+      "phone": "0553829285",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "250",
+      "name": "عبدالرحمن العنزي",
+      "empNo": "3605",
+      "passwordHash": "$2y$10$bNndOzFDNtCJbkLYGK78FeiokzI1GHsJKDu0MWZhjBhRC.oiyJDjO",
+      "pinHash": "$2y$10$HiLPFZq1QC9aMfsKTStmP.3QgxJEYeOC0OCODCg1l6RcWJuZwiePG",
+      "phone": "0538229634",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "251",
+      "name": "احمد مهدي العنزي",
+      "empNo": "3606",
+      "passwordHash": "$2y$10$qrI3RWFC6MpjiSSWDHjZBewOGQbPRMnZIQWguMQblV.GZBFvABgiy",
+      "pinHash": "$2y$10$sAS344ypVjgQsjiTMLHh..lGqdKFcgZXHHxJjFOLsnm0gae4wXUUm",
+      "phone": "0583494273",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "252",
+      "name": "احمد كعبي",
+      "empNo": "3483",
+      "passwordHash": "$2y$10$W1o6y5T2p2.U6kp3V.6mi.8xEWNdUkdGSZi/4BQpngiMDOtm65.Qq",
+      "pinHash": "$2y$10$J9pH.nCzMm1wiZ0oToKwfeP9TrJKgMcdsDjq2HmWN61S0lcR57A3O",
+      "phone": "0507066157",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "253",
+      "name": "يزيد العطوي",
+      "empNo": "3724",
+      "passwordHash": "$2y$10$/gu612OPdgzkUmVpfGD4Oe44gxHpgy6RM6DACnF6bQsRDppHpstba",
+      "pinHash": "$2y$10$XW2cdShZ1sxyj4mwRY4rX.PCGAwlF1Ot5p6afZR2BGkDPt1FNstkG",
+      "phone": "0562702791",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "254",
+      "name": "عمر القصيمي",
+      "empNo": "3836",
+      "passwordHash": "$2y$10$WNZuHZsK7bflpr2PT8k0TOiDkquOZSrTdORX4jhWffgzsowcfYU1i",
+      "pinHash": "$2y$10$qwqOfYF9Tht5ZUj5/Xw7pepQHuPIjElfx./czy5p4NEE28E1H6fz.",
+      "phone": "0541200858",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "255",
+      "name": "محمد الظهير",
+      "empNo": "3906",
+      "passwordHash": "$2y$10$M5uTbJBdd4i8oujRFDpqPOdqY2uoVRoc.qwUxFKSlzoWlnCNP7NvC",
+      "pinHash": "$2y$10$pp/7fZaCsVau0bUaq.RMDewuCKvNWTnSaYsk4cWRPVh5JlmH7PoA6",
+      "phone": "0509539101",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "256",
+      "name": "فهد الشهري",
+      "empNo": "3641",
+      "passwordHash": "$2y$10$eZ7nTHuo10wv5VP2LjFQQermWxkZAjygouvUUkN4WnCEge2h5ttRa",
+      "pinHash": "$2y$10$fLXxlNZf9WduWIZdUawq8u.XcJ8u5f79OlfuCeOy0kPwkp1kBrVaW",
+      "phone": "0532311282",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "257",
+      "name": "بدر العريفي",
+      "empNo": "3503",
+      "passwordHash": "$2y$10$Ox/fC9MkHbAY6q4JDf5hIeNA4Nbdmfu3rh1UvhAvDKjMD2aN5k0bG",
+      "pinHash": "$2y$10$T2rUd5ARuN7s8jKGF0HoKOwV5eFqjbuhPWrVaD3sG1q6rF/igvaf2",
+      "phone": "0554477598",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "258",
+      "name": "test",
+      "empNo": "2020",
+      "passwordHash": "$2y$10$BIQR0d.K0ewKmL.mFZ/WSuMkGvEAKQ4969XrelGZS64JZvKYufSYq",
+      "pinHash": "$2y$10$GSZfM0PdYR0BQTHMjiBgBOtXXKUAY82EdjUqAVVeR2Gg0l/kv3Iki",
+      "phone": "2020",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "259",
+      "name": "شبيب علي الدوسري",
+      "empNo": "3986",
+      "passwordHash": "$2y$10$vIusLA0P1.eXSsiFPPdWROxMZqwtmNCnJak0Qx8aYJ.H.44MHF7AG",
+      "pinHash": "$2y$10$vuClwig5VBjKaVoYVJUlA.teBMk8rv1a./cxCeoGc0Ugv0fe4wBA2",
+      "phone": "0554716405",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "260",
+      "name": "فهد هادي ال مبطي",
+      "empNo": "3607",
+      "passwordHash": "$2y$10$TOEOFfMNDPOCEAIoHau6D.vcX9G2eSC0fSsqw5fVcVKtnqZEWZGai",
+      "pinHash": "$2y$10$QxFv5mhPNLezLOLDmYQNu.OnjlCSeLBzK2n4cERy3O4Rm1pavXM22",
+      "phone": "0537840526",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 1
+    },
+    {
+      "id": "261",
+      "name": "محمد راشد الزهراني",
+      "empNo": "3528",
+      "passwordHash": "$2y$10$JB9mWO.kgXtjYcppgG02JOjtR0gaH4NLLJvHlfIS.Bz97t3dchf9i",
+      "pinHash": "$2y$10$PT9bSxBvY0KsjMfW28JOn.To/oDnciB1/Y.wn7xk2Kh3Ky18B4J3S",
+      "phone": "0500535215",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "262",
+      "name": "احمد عبدالله الحربي",
+      "empNo": "3792",
+      "passwordHash": "$2y$10$0OzZoKFps61EBwJaMY5tXuh3LxOcovUByq6DM8s6CvPqF4hsNbQW.",
+      "pinHash": "$2y$10$I3Zx3ipKdqS23vio3LW.X.4qUmCS0DIDFCV6evMU.FstAo98nYw22",
+      "phone": "0554471378",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "263",
+      "name": "عبدالمحسن عبدالله الزهراني",
+      "empNo": "3749",
+      "passwordHash": "$2y$10$YV47TJ5sJCRvDwWXSznliumHxT1bPJ6ozF/tDmQAb4RFIbh1DCV/a",
+      "pinHash": "$2y$10$YV47TJ5sJCRvDwWXSznliumHxT1bPJ6ozF/tDmQAb4RFIbh1DCV/a",
+      "phone": "0538795875",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "264",
+      "name": "ريان أحمد اليامي",
+      "empNo": "3860",
+      "passwordHash": "$2y$10$Hn.mjrkmS42zeaDD1yY1GOb3y2ECPJzYvFF68Viz9PvpvqxC/68IG",
+      "pinHash": "$2y$10$uAbehefGUeZiUpMuH9A/C.4FUcRsmDNl3bdlliaXtcckGERkUn0em",
+      "phone": "0536349793",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "265",
+      "name": "محمد احمد الغامدي",
+      "empNo": "3849",
+      "passwordHash": "$2y$10$A1TVNn645O5rlsOL84qlkew2YGE5rsYYf6OfqOMaICZ5Io9ny1fp6",
+      "pinHash": "$2y$10$A.j552IFJT8waUmhUYa94OyoTYGjiLEEENGpenNERlvvN/2KeiIEi",
+      "phone": "0554155267",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "266",
+      "name": "سلمان الحميدي العنزي",
+      "empNo": "3824",
+      "passwordHash": "$2y$10$PqYK6zq7Ygys7kboG4J7Jeb/OEDdEOvgMJaO1yNvBRukasOeyvbSC",
+      "pinHash": "$2y$10$PqYK6zq7Ygys7kboG4J7Jeb/OEDdEOvgMJaO1yNvBRukasOeyvbSC",
+      "phone": "0550297416",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "267",
+      "name": "خالد سعد الدوسري",
+      "empNo": "3901",
+      "passwordHash": "$2y$10$ixngNDqQ6n.Q4D94n4wjSuJ6mywM7ylZG/7ffFkJl7XMp2JaviSwC",
+      "pinHash": "$2y$10$ixngNDqQ6n.Q4D94n4wjSuJ6mywM7ylZG/7ffFkJl7XMp2JaviSwC",
+      "phone": "0561373002",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "268",
+      "name": "فيصل مداوي القحطاني",
+      "empNo": "3977",
+      "passwordHash": "$2y$10$meOZgnZeOmyWQ6pn9ryCXOgYPvNzukfE0SKNbNNOmftkKDFIfQ8Z2",
+      "pinHash": "$2y$10$/lsUbabqtZoFBMVS0ODXluDTZ.FgfC9aEkJwjF/c/Oqjgwy3sjA.S",
+      "phone": "0550076763",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "269",
+      "name": "سعود محمد الدوسري",
+      "empNo": "3991",
+      "passwordHash": "$2y$10$jqrbXrEy/z/zD7dZR6FMfuGm5lg7Zx5Z9pV0PzhytuqdwBN7ZlP0G",
+      "pinHash": "$2y$10$jqrbXrEy/z/zD7dZR6FMfuGm5lg7Zx5Z9pV0PzhytuqdwBN7ZlP0G",
+      "phone": "0502944899",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "270",
+      "name": "بندر سرور العتيبي",
+      "empNo": "3737",
+      "passwordHash": "$2y$10$WsRjPpLDla3QttA16JOcU.s1oj1TxIwJWFFVxeR0c0dstrpqz.7fq",
+      "pinHash": "$2y$10$WsRjPpLDla3QttA16JOcU.s1oj1TxIwJWFFVxeR0c0dstrpqz.7fq",
+      "phone": "0501497728",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "271",
+      "name": "محمد صقر الحربي",
+      "empNo": "3883",
+      "passwordHash": "$2y$10$SPGWs5B2Z.GcDvLbYe958.Ky8A7tsooCmpu6BN99B8rTUCcaeChkq",
+      "pinHash": "$2y$10$SPGWs5B2Z.GcDvLbYe958.Ky8A7tsooCmpu6BN99B8rTUCcaeChkq",
+      "phone": "0551070840",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "272",
+      "name": "فارس عطيه الغامدي",
+      "empNo": "3569",
+      "passwordHash": "$2y$10$rkP3s9H3xsFLQMfhhJ4TmuagZeqIUyuZslNfFCD.qGhDmUsN5aEOi",
+      "pinHash": "$2y$10$rkP3s9H3xsFLQMfhhJ4TmuagZeqIUyuZslNfFCD.qGhDmUsN5aEOi",
+      "phone": "0532586562",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "273",
+      "name": "متعب عبدالعزيز البعيجان",
+      "empNo": "3852",
+      "passwordHash": "$2y$10$iCtWt8BawSPrtmrM6jBI7u9/5KvkF0uA3MQPu7EJVPWv/N6lNotGO",
+      "pinHash": "$2y$10$x.YwM/KD3m3wzoDhRIuFe.ZPyLjxRbI6mIA95TNGVbOf5pbwWBSbS",
+      "phone": "0545791549",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "274",
+      "name": "عايض سعد القحطاني",
+      "empNo": "3730",
+      "passwordHash": "$2y$10$5M2wB5ySPfFVRNIwZptIx.2XQb8LwHP5RC3B12e29Tysnvv6hXbRy",
+      "pinHash": "$2y$10$im7Tx3exRY.eZRK8bl52ieGVmB2lD.C1gOZe/qbt.CP7YcMutVyWe",
+      "phone": "0541185097",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "275",
+      "name": "فيصل محمد الحربي",
+      "empNo": "3952",
+      "passwordHash": "$2y$10$tfVXmGEq8.6irarVzybMBOiw1c/eIs0HmedLDPWI3hV2GNzBHI.wa",
+      "pinHash": "$2y$10$1bQ.xu6vg4PQfkMUTE4j1OWzZ8LMdouR322NSQs0rk3rgpX6R3AHa",
+      "phone": "0550180859",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "276",
+      "name": "سعود سعد العتيبي",
+      "empNo": "3929",
+      "passwordHash": "$2y$10$HyFEzPiglwx6vf9Ea6fTqeZrUp8HpOHhHB5UPzDGCqXhI0CKNBKXi",
+      "pinHash": "$2y$10$72ke1JrTiCDxNBcGxABr2uedy3ZWbS1MWj//fb91hqtTdmtfkZKmu",
+      "phone": "0545474211",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "277",
+      "name": "عبدالملك علي عربي",
+      "empNo": "3708",
+      "passwordHash": "$2y$10$kTJaM0A/3elJEwrmY9g6Neicw33elrMqhCcfV7pIXLAKnFcqcxeRe",
+      "pinHash": "$2y$10$.8mm9VzHh05zUyfbX/noje20k4y3EJitsGy6lj9bXMqU4ltKvzv7K",
+      "phone": "0599276156",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "278",
+      "name": "محمد مبارك الدوسري",
+      "empNo": "3714",
+      "passwordHash": "$2y$10$mSx0rQTPUd0OCaJbb0Q9E.TJcFEpDbfNfiKiEqp1KavrQLOXplkbK",
+      "pinHash": "$2y$10$mSx0rQTPUd0OCaJbb0Q9E.TJcFEpDbfNfiKiEqp1KavrQLOXplkbK",
+      "phone": "0507821818",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "279",
+      "name": "سعود معيض الوادعي",
+      "empNo": "3497",
+      "passwordHash": "$2y$10$hp.vnY3nAoXocP52nQ5ycOAkbLJNgqgDCD1/4mEou8nnnm7zIyzgy",
+      "pinHash": "$2y$10$hp.vnY3nAoXocP52nQ5ycOAkbLJNgqgDCD1/4mEou8nnnm7zIyzgy",
+      "phone": "0558343164",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "280",
+      "name": "يزيد عبدالرحمن المطيري",
+      "empNo": "3719",
+      "passwordHash": "$2y$10$bLZVMWFFLMqAot6CHqPNfe5cFsqJ2YQn17zCgxlvRgt1Z7pKNuJrS",
+      "pinHash": "$2y$10$bLZVMWFFLMqAot6CHqPNfe5cFsqJ2YQn17zCgxlvRgt1Z7pKNuJrS",
+      "phone": "0559344934",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "281",
+      "name": "احمد عناد العنزي",
+      "empNo": "3735",
+      "passwordHash": "$2y$10$sQu7ADet7UVhrtBheFbf3uLHOd8pBsWw9Q4rhCbiJMKVAdiZ6l.7e",
+      "pinHash": "$2y$10$sQu7ADet7UVhrtBheFbf3uLHOd8pBsWw9Q4rhCbiJMKVAdiZ6l.7e",
+      "phone": "0531468001",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "282",
+      "name": "فهد محمد المطيري",
+      "empNo": "3553",
+      "passwordHash": "$2y$10$jbpztT5xitbEhWI9sSqiLurf59Z7PHsAEfZnWUo4Axlkv4Ss8dk/y",
+      "pinHash": "$2y$10$jbpztT5xitbEhWI9sSqiLurf59Z7PHsAEfZnWUo4Axlkv4Ss8dk/y",
+      "phone": "0502132242",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "283",
+      "name": "عبدالعزيز محمد الاسمري",
+      "empNo": "3752",
+      "passwordHash": "$2y$10$U2ocgLntRnfX2LAdCAjC9OAnBH4qwtoq3OddLBsiVRI.2D9jalbcO",
+      "pinHash": "$2y$10$1HkVdl9Ip.7V3N1rvofTIu8t868spNXxo0cilSvdn2d5SYos3pI/i",
+      "phone": "0500870275",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "286",
+      "name": "خالد",
+      "empNo": "1001",
+      "passwordHash": "",
+      "pinHash": "$2y$10$44FY4GKb3TcdAeQFDSFMVu6jV69DVTyaQRLKIQD0s3LzOJKN1YTYe",
+      "phone": "0501234567",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1,
+        2
+      ],
+      "maxShiftsPerDay": 2
+    },
+    {
+      "id": "287",
+      "name": "سارة",
+      "empNo": "1002",
+      "passwordHash": "",
+      "pinHash": "$2y$10$rQUtSby.eJ7E/f5Qmfejp.fdQjlEGVF0sKLvV7rpwwCOwr44SghnK",
+      "phone": "0507654321",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        1
+      ],
+      "maxShiftsPerDay": 1
+    },
+    {
+      "id": "288",
+      "name": "محمد",
+      "empNo": "1003",
+      "passwordHash": "",
+      "pinHash": "$2y$10$rNuWVn7vb4qK6ab55z.Hm.cuNqqp0fyI8bg4KQEmXS/KhmbUP0caq",
+      "phone": "0551239876",
+      "deviceId": null,
+      "active": true,
+      "adminId": null,
+      "allowedLines": [
+        2
+      ],
+      "maxShiftsPerDay": 1
+    }
+  ],
+  "shifts": [
+    {
+      "id": "206",
+      "name": "فترة صباحية",
+      "line": 1,
+      "start": "07:00",
+      "end": "10:00",
+      "capacity": 5,
+      "color": "#2563eb",
+      "isOpen": true,
+      "regOpenTime": "06:00",
+      "regCloseTime": "07:30",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "207",
+      "name": "فترة مسائية",
+      "line": 1,
+      "start": "15:00",
+      "end": "18:00",
+      "capacity": 4,
+      "color": "#7c3aed",
+      "isOpen": true,
+      "regOpenTime": "14:00",
+      "regCloseTime": "15:30",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "209",
+      "name": "فترة إضافية",
+      "line": 2,
+      "start": "12:00",
+      "end": "14:00",
+      "capacity": 2,
+      "color": "#059669",
+      "isOpen": true,
+      "regOpenTime": "11:00",
+      "regCloseTime": "12:30",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "208",
+      "name": "فترة ليلية",
+      "line": 2,
+      "start": "20:00",
+      "end": "23:00",
+      "capacity": 3,
+      "color": "#be185d",
+      "isOpen": true,
+      "regOpenTime": "19:00",
+      "regCloseTime": "20:30",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "registrations": {},
+  "vacations": [],
+  "attendanceLog": [],
+  "deviceRequests": [],
+  "logs": [],
+  "deviceId": null,
+  "lastResetDate": "2026-07-14"
+}

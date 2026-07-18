@@ -1,0 +1,419 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "email": "admin@system.com",
+            "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+            "password_text": null,
+            "full_name": "مدير النظام",
+            "phone": "01018763267",
+            "role": "admin",
+            "status": "active",
+            "created_at": "2026-07-14 20:10:13",
+            "updated_at": "2026-07-14 20:10:36"
+        },
+        {
+            "id": 4,
+            "username": "0453652178",
+            "email": "0453652178@shift.local",
+            "password": "$2y$10$dWWsjBIOMO8N8LvPUrUu5.nJJOFl2hDcI4dpwa4Y8O\/j1ELoDLjCy",
+            "password_text": "2005",
+            "full_name": "Abdullah Reda",
+            "phone": "0453652178",
+            "role": "employee",
+            "status": "active",
+            "created_at": "2026-07-14 20:15:22",
+            "updated_at": "2026-07-14 20:15:22"
+        },
+        {
+            "id": 6,
+            "username": "0758493920",
+            "email": "0758493920@shift.local",
+            "password": "$2y$10$.7.xArBz6TubLqdwHdloUu6BUZhs448QgI0E7cIccjgGnLn3ou.nO",
+            "password_text": null,
+            "full_name": "محمد",
+            "phone": "0758493920",
+            "role": "supervisor",
+            "status": "active",
+            "created_at": "2026-07-14 20:15:52",
+            "updated_at": "2026-07-14 20:15:52"
+        }
+    ],
+    "employees": [
+        {
+            "id": 246,
+            "user_id": null,
+            "employee_code": "",
+            "line1": 0,
+            "line2": 0,
+            "max_shifts_per_day": 1,
+            "department": null,
+            "position": null,
+            "hire_date": null,
+            "salary": null,
+            "supervisor_id": null,
+            "status": "active",
+            "created_at": "2026-07-14 20:54:50",
+            "updated_at": "2026-07-14 20:54:50"
+        }
+    ],
+    "supervisors": [
+        {
+            "id": 1,
+            "user_id": 6,
+            "supervisor_code": "SUP-2026-5585",
+            "department": null,
+            "position": null,
+            "hire_date": "2026-07-14",
+            "employees_count": 0,
+            "status": "active",
+            "created_at": "2026-07-14 20:15:52",
+            "updated_at": "2026-07-14 20:15:52"
+        }
+    ],
+    "shifts": [],
+    "shift_assignments": [],
+    "leaves": [],
+    "activity_logs": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "action": "إضافة شيفت",
+            "description": "تم إضافة شيفت جديد: الاول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "create",
+            "module": "shifts",
+            "created_at": "2026-07-14 20:12:30"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "action": "تعديل شيفت",
+            "description": "تم تعديل الشيفت: الاول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "update",
+            "module": "shifts",
+            "created_at": "2026-07-14 20:13:25"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "action": "إغلاق التسجيل",
+            "description": "تم إغلاق التسجيل للشيفت: الاول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "update",
+            "module": "shifts",
+            "created_at": "2026-07-14 20:13:59"
+        },
+        {
+            "id": 4,
+            "user_id": 1,
+            "action": "فتح التسجيل",
+            "description": "تم فتح التسجيل للشيفت: الاول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "update",
+            "module": "shifts",
+            "created_at": "2026-07-14 20:14:03"
+        },
+        {
+            "id": 5,
+            "user_id": 1,
+            "action": "إضافة موظف",
+            "description": "تم إضافة موظف جديد: Abdullah Reda",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "create",
+            "module": "employees",
+            "created_at": "2026-07-14 20:15:22"
+        },
+        {
+            "id": 6,
+            "user_id": 1,
+            "action": "إضافة مشرف",
+            "description": "تم إضافة مشرف جديد: محمد",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "create",
+            "module": "supervisors",
+            "created_at": "2026-07-14 20:15:52"
+        },
+        {
+            "id": 7,
+            "user_id": 1,
+            "action": "تحديث خطوط الموظف",
+            "description": "تم تحديث خطوط الموظف ID=1",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "update",
+            "module": "employees",
+            "created_at": "2026-07-14 20:23:22"
+        },
+        {
+            "id": 8,
+            "user_id": 1,
+            "action": "تم تسجيل الخروج",
+            "description": "قام مدير النظام بتسجيل الخروج",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "logout",
+            "module": null,
+            "created_at": "2026-07-14 20:23:28"
+        },
+        {
+            "id": 9,
+            "user_id": 4,
+            "action": "تم تسجيل الدخول",
+            "description": "قام Abdullah Reda بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:23:35"
+        },
+        {
+            "id": 10,
+            "user_id": 4,
+            "action": "تم تسجيل الخروج",
+            "description": "قام Abdullah Reda بتسجيل الخروج",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "logout",
+            "module": null,
+            "created_at": "2026-07-14 20:23:52"
+        },
+        {
+            "id": 11,
+            "user_id": 1,
+            "action": "تم تسجيل الدخول",
+            "description": "قام مدير النظام بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:23:58"
+        },
+        {
+            "id": 12,
+            "user_id": 1,
+            "action": "تم تسجيل الدخول",
+            "description": "قام مدير النظام بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:28:42"
+        },
+        {
+            "id": 13,
+            "user_id": 1,
+            "action": "تم تسجيل الدخول",
+            "description": "قام مدير النظام بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:28:45"
+        },
+        {
+            "id": 14,
+            "user_id": 4,
+            "action": "تم تسجيل الدخول",
+            "description": "قام Abdullah Reda بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:29:05"
+        },
+        {
+            "id": 15,
+            "user_id": 4,
+            "action": "تم تسجيل الخروج",
+            "description": "قام Abdullah Reda بتسجيل الخروج",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "logout",
+            "module": null,
+            "created_at": "2026-07-14 20:29:28"
+        },
+        {
+            "id": 16,
+            "user_id": 1,
+            "action": "تم تسجيل الدخول",
+            "description": "قام مدير النظام بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:29:34"
+        },
+        {
+            "id": 17,
+            "user_id": 4,
+            "action": "تم تسجيل الدخول",
+            "description": "قام Abdullah Reda بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:36:19"
+        },
+        {
+            "id": 18,
+            "user_id": 4,
+            "action": "تم تسجيل الخروج",
+            "description": "قام Abdullah Reda بتسجيل الخروج",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "logout",
+            "module": null,
+            "created_at": "2026-07-14 20:38:39"
+        },
+        {
+            "id": 19,
+            "user_id": 1,
+            "action": "تم تسجيل الدخول",
+            "description": "قام مدير النظام بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:38:46"
+        },
+        {
+            "id": 20,
+            "user_id": 1,
+            "action": "تم تسجيل الخروج",
+            "description": "قام مدير النظام بتسجيل الخروج",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "logout",
+            "module": null,
+            "created_at": "2026-07-14 20:39:16"
+        },
+        {
+            "id": 21,
+            "user_id": 4,
+            "action": "تم تسجيل الدخول",
+            "description": "قام Abdullah Reda بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:39:54"
+        },
+        {
+            "id": 22,
+            "user_id": 4,
+            "action": "تم تسجيل الخروج",
+            "description": "قام Abdullah Reda بتسجيل الخروج",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/18.5 Mobile\/15E148 Safari\/604.1",
+            "action_type": "logout",
+            "module": null,
+            "created_at": "2026-07-14 20:46:13"
+        },
+        {
+            "id": 23,
+            "user_id": 1,
+            "action": "تم تسجيل الدخول",
+            "description": "قام مدير النظام بتسجيل الدخول",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/18.5 Mobile\/15E148 Safari\/604.1",
+            "action_type": "login",
+            "module": null,
+            "created_at": "2026-07-14 20:46:19"
+        },
+        {
+            "id": 24,
+            "user_id": 1,
+            "action": "استعادة نسخة احتياطية",
+            "description": "تم استعادة نسخة احتياطية JSON من خلال رفع ملف: backup_2026-07-14.json",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "backup",
+            "module": "backups",
+            "created_at": "2026-07-14 20:54:50"
+        },
+        {
+            "id": 25,
+            "user_id": 1,
+            "action": "حذف شيفت",
+            "description": "تم حذف الشيفت: ",
+            "ip_address": "::1",
+            "user_agent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/150.0.0.0 Safari\/537.36",
+            "action_type": "delete",
+            "module": "shifts",
+            "created_at": "2026-07-14 20:56:12"
+        }
+    ],
+    "settings": [
+        {
+            "id": 1,
+            "setting_key": "site_name",
+            "setting_value": "نظام إدارة الشيفتات",
+            "description": "اسم الموقع",
+            "created_at": "2026-07-14 20:10:14",
+            "updated_at": "2026-07-14 20:10:14"
+        },
+        {
+            "id": 2,
+            "setting_key": "timezone",
+            "setting_value": "Africa\/Cairo",
+            "description": "المنطقة الزمنية",
+            "created_at": "2026-07-14 20:10:14",
+            "updated_at": "2026-07-14 20:10:14"
+        },
+        {
+            "id": 3,
+            "setting_key": "date_format",
+            "setting_value": "Y-m-d",
+            "description": "تنسيق التاريخ",
+            "created_at": "2026-07-14 20:10:14",
+            "updated_at": "2026-07-14 20:10:14"
+        },
+        {
+            "id": 4,
+            "setting_key": "time_format",
+            "setting_value": "H:i",
+            "description": "تنسيق الوقت",
+            "created_at": "2026-07-14 20:10:14",
+            "updated_at": "2026-07-14 20:10:14"
+        },
+        {
+            "id": 5,
+            "setting_key": "default_shift",
+            "setting_value": "1",
+            "description": "الشيفت الافتراضي",
+            "created_at": "2026-07-14 20:10:14",
+            "updated_at": "2026-07-14 20:10:14"
+        },
+        {
+            "id": 6,
+            "setting_key": "work_days",
+            "setting_value": "Sunday,Monday,Tuesday,Wednesday,Thursday",
+            "description": "أيام العمل",
+            "created_at": "2026-07-14 20:10:14",
+            "updated_at": "2026-07-14 20:10:14"
+        },
+        {
+            "id": 7,
+            "setting_key": "leave_balance",
+            "setting_value": "21",
+            "description": "رصيد الإجازات السنوي",
+            "created_at": "2026-07-14 20:10:14",
+            "updated_at": "2026-07-14 20:10:14"
+        }
+    ],
+    "meta": {
+        "created_at": "2026-07-14 20:56:16",
+        "database": "shift_management",
+        "created_by": 1,
+        "tables": 8
+    }
+}
